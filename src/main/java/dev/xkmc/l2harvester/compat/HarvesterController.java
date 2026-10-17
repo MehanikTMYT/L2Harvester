@@ -11,7 +11,7 @@ public class HarvesterController {
 
 	public static boolean visitNewPosition(MovementBehaviour self, MovementContext context, BlockPos pos) {
 		Level level = context.world;
-		if (level.isClientSide) return false;
+		if (level.isClientSide()) return false;
 		BlockState state = level.getBlockState(pos);
 		if (!(state.getBlock() instanceof HarvestableBlock block)) return false;
 		var ans = block.getHarvestResult(level, state, pos);

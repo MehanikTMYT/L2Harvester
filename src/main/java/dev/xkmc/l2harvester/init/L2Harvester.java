@@ -9,7 +9,7 @@ import net.neoforged.neoforge.data.event.GatherDataEvent;
 import org.slf4j.Logger;
 
 @Mod(L2Harvester.MODID)
-@EventBusSubscriber(modid = L2Harvester.MODID, bus = EventBusSubscriber.Bus.MOD)
+@EventBusSubscriber(modid = L2Harvester.MODID)
 public class L2Harvester {
 
 	public static final String MODID = "l2harvester";

@@ -4,3 +4,6 @@ run/
 build/
 .DS_Store
 secrets.properties
+/port-libs/
+/port-logs/
+/runs/
