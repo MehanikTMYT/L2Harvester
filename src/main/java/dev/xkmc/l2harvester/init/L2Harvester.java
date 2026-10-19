@@ -25,7 +25,7 @@ public class L2Harvester {
 	}
 
 	@SubscribeEvent
-	public static void gatherData(GatherDataEvent event) {
+	public static void gatherData(GatherDataEvent.Client event) {
 	}
 
 }
